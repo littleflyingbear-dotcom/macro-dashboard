@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 05:11:39",
+  "updated_at": "2026-12-28 05:26:45",
   "source_note": "FX and gold from Yahoo Finance chart API. RMB gold price is estimated from XAU/USD and USD/CNY.",
   "errors": [
     "XAUUSD: HTTP Error 404: Not Found"
@@ -9,33 +9,49 @@
       "key": "USDCNY",
       "name": "美元兑人民币",
       "symbol": "USD/CNY",
-      "value": 6.6827,
-      "change_pct": -0.336,
+      "value": 6.6835,
+      "change_pct": -0.324,
       "digits": 4
     },
     {
       "key": "AUDCNY",
       "name": "澳元兑人民币",
       "symbol": "AUD/CNY",
-      "value": 4.3427,
-      "change_pct": -0.39,
+      "value": 4.3408,
+      "change_pct": -0.434,
       "digits": 4
     },
     {
       "key": "EURCNY",
       "name": "欧元兑人民币",
       "symbol": "EUR/CNY",
-      "value": 7.1282,
-      "change_pct": -0.4,
+      "value": 7.1403,
+      "change_pct": -0.231,
       "digits": 4
     },
     {
       "key": "JPYCNY100",
       "name": "100日元兑人民币",
       "symbol": "100JPY/CNY",
-      "value": 4.1118,
-      "change_pct": -0.767,
+      "value": 4.114,
+      "change_pct": -0.714,
       "digits": 4
+    },
+    {
+      "key": "XAUUSD",
+      "name": "国际金价",
+      "symbol": "XAU/USD",
+      "value": 3622.6,
+      "change_pct": -0.661,
+      "digits": 2
+    },
+    {
+      "key": "XAUCNYG",
+      "name": "人民币金价估算",
+      "symbol": "CNY/克",
+      "value": 778.42,
+      "change_pct": -0.983,
+      "digits": 2
     }
   ],
   "history": [
@@ -301,13 +317,13 @@
       "XAUCNYG": 786.15
     },
     {
-      "date": "12-25",
-      "USDCNY": 6.6827,
-      "AUDCNY": 4.3427,
-      "EURCNY": 7.1282,
-      "JPYCNY100": 4.1118,
-      "XAUUSD": null,
-      "XAUCNYG": null
+      "date": "12-28",
+      "USDCNY": 6.6835,
+      "AUDCNY": 4.3408,
+      "EURCNY": 7.1403,
+      "JPYCNY100": 4.114,
+      "XAUUSD": 3622.6,
+      "XAUCNYG": 778.42
     }
   ]
 }
